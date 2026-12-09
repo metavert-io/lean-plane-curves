@@ -1,0 +1,11 @@
+lean-plane-curves
+https://github.com/metavert-io/lean-plane-curves
+
+Copyright (c) 2026 Metavert LLC.
+
+Everything in this repository (the Lean library, the examples, the scripts, the CI workflow, the Lake
+files and the documentation) is licensed under the MIT License: see LICENSE.
+
+No third-party code or text is included, so no file is under another licence. Mathlib and the
+packages it depends on, which Lake downloads when you build, are not part of this repository and
+keep their own licences (the Apache License 2.0 for Mathlib).

@@ -1,0 +1,29 @@
+# lean-plane-curves: envelopes, caustics and rolling curves in Lean 4.
+#
+# Pinned to Lean v4.33.1 and Mathlib v4.33.1 (commit 0df444a360eaa60ab8c11dca51a86af692955474).
+# lake-manifest.json locks every dependency.
+
+name = "plane_curves"
+keywords = ["math", "geometry", "plane curves", "envelopes", "caustics", "lean4", "mathlib"]
+defaultTargets = ["PlaneCurves", "Examples"]
+
+[leanOptions]
+autoImplicit = true
+relaxedAutoImplicit = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+# The library: PlaneCurves.Envelope, PlaneCurves.Reflection, PlaneCurves.RollingCurves.
+# Each file imports Mathlib only and can also be copied into another project on its own.
+[[lean_lib]]
+name = "PlaneCurves"
+
+# Examples that use the library: a short tour of the three files (examples/Quickstart.lean) and
+# worked examples of how they fit together (examples/WorkedExamples.lean, explained in docs/examples.md).
+[[lean_lib]]
+name = "Examples"
+srcDir = "examples"
+roots = ["Quickstart", "WorkedExamples"]

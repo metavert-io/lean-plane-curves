@@ -1,0 +1,40 @@
+{
+  "title": "lean-plane-curves: envelopes, caustics and rolling curves in Lean 4",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Radoff, Jon",
+      "affiliation": "Metavert LLC"
+    }
+  ],
+  "description": "<p>Lean 4 libraries for the classical geometry of plane curves, accepted by the Lean kernel with only the standard axioms (propext, Classical.choice, Quot.sound).</p><ul><li><b>Envelopes</b>: characteristic points of a family of lines (the classical condition F = ∂F/∂s = 0), the theorem that the tangent lines of a curve have the curve as envelope away from stationary directions, involutes meeting the tangent lines at right angles, and the finiteness tools needed to recover the whole envelope by closure (an analytic function that is not identically zero has finitely many zeros on a compact interval).</li><li><b>Reflection and catacaustics</b>: reflection in a line, the reflection law, and the string construction of a mirror with a prescribed catacaustic for a point source (Gergonne; Zwikker, Philips Res. Rep. 3 (1948); for parallel rays Hungerbühler, The inverse caustic problem, Amer. Math. Monthly 127 (2020)), proved through Fermat's principle.</li><li><b>Rolling circles</b>: circles rolling on a line and inside each other, with the theorem that any epicycle sum with a drift, plus one last circle of any radius, is the track of a rolling chain (rolling equals sliding), determinacy, containment in the upper half-plane, rolling without slipping for differentiable motions, Fourier tools for approximating linear functions by epicycle sums, and the cycloid.</li></ul><p>The record contains the Lean sources, worked examples, a usage guide and a reference for every declaration, a Lake project pinned to Lean v4.33.1 and Mathlib v4.33.1, and CI that rebuilds everything and audits the axioms of the headline theorems. Written for MathOverflow questions 75205 and 464148. Produced by an AI agent pipeline (Claude Code) under the direction of Jon Radoff.</p>",
+  "license": "MIT",
+  "keywords": [
+    "plane curves",
+    "envelopes",
+    "caustics",
+    "catacaustic",
+    "involutes",
+    "reflection",
+    "rolling curves",
+    "roulettes",
+    "cycloid",
+    "epicycles",
+    "formal verification",
+    "Lean 4",
+    "Mathlib"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathoverflow.net/questions/75205",
+      "relation": "references",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://mathoverflow.net/questions/464148",
+      "relation": "references",
+      "resource_type": "other"
+    }
+  ]
+}

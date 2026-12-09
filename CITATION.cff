@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this library, please cite it as below."
+type: software
+title: "lean-plane-curves: envelopes, caustics and rolling curves in Lean 4"
+version: 1.0.0
+date-released: 2026-12-10
+# TODO(release-day): once Zenodo has minted it, add "doi: 10.5281/zenodo.NNNNNNNN".
+license: MIT
+repository-code: "https://github.com/metavert-io/lean-plane-curves"
+authors:
+  - family-names: Radoff
+    given-names: Jon
+    affiliation: "Metavert LLC"
+abstract: >-
+  Lean 4 libraries for the classical geometry of plane curves, accepted by the Lean kernel with only
+  the standard axioms: envelopes of families of lines (characteristic points, the theorem that the
+  tangent lines of a curve envelope it, involutes, finitely many singular parameters for analytic
+  data), reflection in the plane and the string construction of a mirror with a prescribed
+  catacaustic, and circles rolling on a line and inside each other (rolling equals sliding,
+  determinacy, rolling without slipping, Fourier tools for epicycle sums, the cycloid). Includes
+  worked examples, a usage guide and a reference for every declaration. Pinned to Lean v4.33.1 and
+  Mathlib v4.33.1.
+keywords:
+  - plane curves
+  - envelopes
+  - caustics
+  - catacaustic
+  - involutes
+  - reflection
+  - rolling curves
+  - roulettes
+  - cycloid
+  - epicycles
+  - formal verification
+  - Lean 4
+  - Mathlib
