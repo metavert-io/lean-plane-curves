@@ -1,7 +1,7 @@
 /-
 Part of lean-plane-curves (https://github.com/metavert-io/lean-plane-curves).
 MIT License © 2026 Metavert LLC.
-If you use this library, please cite: Jon Radoff, lean-plane-curves (2026), https://github.com/metavert-io/lean-plane-curves.
+If you use this library, please cite: Jon Radoff, lean-plane-curves (2026), https://doi.org/10.5281/zenodo.25060017.
 -/
 import PlaneCurves
 
