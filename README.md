@@ -8,8 +8,7 @@ Every proof is checked by the Lean kernel using only the standard axioms (`prope
 `Quot.sound`): no `sorry`, no new axioms, no `native_decide`. Pinned to Lean `v4.33.1` and Mathlib `v4.33.1`;
 each file imports only `Mathlib`.
 
-<!-- TODO(release-day): add the Zenodo DOI badge once the DOI exists:
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.NNNNNNNN.svg)](https://doi.org/10.5281/zenodo.NNNNNNNN) -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25060017.svg)](https://doi.org/10.5281/zenodo.25060017)
 [![build](https://github.com/metavert-io/lean-plane-curves/actions/workflows/build.yml/badge.svg)](https://github.com/metavert-io/lean-plane-curves/actions/workflows/build.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
@@ -248,15 +247,15 @@ Two ways:
 
 If you use these libraries, please cite them. [CITATION.cff](CITATION.cff) has the same data.
 
-<!-- TODO(release-day): once Zenodo has minted the DOI, add publisher = {Zenodo} and doi = {10.5281/zenodo.NNNNNNNN}
-below, check that year matches the release, and put the DOI in the citation line of the header of each .lean file. -->
 ```bibtex
 @software{radoff_lean_plane_curves_2026,
-  author  = {Radoff, Jon},
-  title   = {lean-plane-curves: envelopes, caustics and rolling curves in {Lean} 4},
-  year    = {2026},
-  version = {1.0.0},
-  url     = {https://github.com/metavert-io/lean-plane-curves}
+  author    = {Radoff, Jon},
+  title     = {lean-plane-curves: envelopes, caustics and rolling curves in {Lean} 4},
+  year      = {2026},
+  version   = {1.0.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25060017},
+  url       = {https://github.com/metavert-io/lean-plane-curves}
 }
 ```
 
